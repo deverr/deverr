@@ -1,4 +1,3 @@
-## Hi there 👋
 ![四架无人机飞越五座山峰](./alpine-drone-flight.gif)
 <!--
 **deverr/deverr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
